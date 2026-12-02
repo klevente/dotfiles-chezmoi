@@ -6,6 +6,10 @@ rex.bind("shift+cmd+l", "client.tab.next")
 
 rex.bind("cmd+p", "session.switch")
 
+-- cmd+r replaces the default Refresh Sessions.
+rex.bind("cmd+r", "client.tab.rename")
+rex.bind("shift+cmd+r", "session.rename")
+
 rex.bind("cmd+h", "pane.focus", { direction = "left" })
 rex.bind("cmd+j", "pane.focus", { direction = "down" })
 rex.bind("cmd+k", "pane.focus", { direction = "up" })

@@ -66,7 +66,8 @@
     "ctrl-7": "space.select:7",
     "ctrl-8": "space.select:8",
     "ctrl-9": "space.select:9",
-    "cmd-r": "tab.rename"
+    "cmd-r": "tab.rename",
+    "cmd-shift-r": "space.rename"
   },
   "terminal": {
     "cmd-f": "terminal.search",
