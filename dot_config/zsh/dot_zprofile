@@ -16,3 +16,7 @@ export TERMINAL="alacritty"
 export BROWSER="firefox"
 
 export LESSHISTFILE="$XDG_DATA_HOME/less/lesshst"
+
+# mise's shims (node, pnpm, python, java) in login shells too: apps started from Finder, such as
+# Herdr, take their PATH from a login shell, which doesn't read .zshrc.
+eval "$(mise activate zsh --shims)"
